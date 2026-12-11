@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.arch-baseline",
+      "name": {
+        "default": "芈Arch Baseline·dsh移植",
+        "zh-CN": "芈架构基线与漂移检查·dsh移植"
+      },
+      "description": {
+        "default": "Baseline-first architecture snapshots: file hashes, module groups, import edges, and layering-rule drift checks with evidence.",
+        "zh-CN": "基线优先的架构快照：文件哈希、模块分组、导入边，加上分层规则漂移检查与证据报告。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
