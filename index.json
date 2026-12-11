@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.kline",
+      "name": {
+        "default": "芈Kline Analyst·dsh移植",
+        "zh-CN": "芈K 线与技术指标·dsh移植"
+      },
+      "description": {
+        "default": "Local technical analysis on user-supplied OHLCV candles: SMA/EMA/RSI/MACD/Bollinger/ATR, support-resistance levels, trend and SVG candlestick charts. No market data fetching.",
+        "zh-CN": "对用户提供的 OHLCV K 线做本地技术分析：SMA/EMA/RSI/MACD/布林/ATR、支撑压力位、趋势判定与 SVG 蜡烛图。不联网抓行情。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
