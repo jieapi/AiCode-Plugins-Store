@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.checkpoint-rewind",
+      "name": {
+        "default": "芈Checkpoint Rewind·dsh移植",
+        "zh-CN": "芈工作区快照回退·dsh移植"
+      },
+      "description": {
+        "default": "Content-addressed local workspace snapshots before risky edits, with diff and confirm-gated one-shot restore.",
+        "zh-CN": "改动前给本地工作区做内容寻址快照，支持差异对比与需 confirm 的一次性回退。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
