@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.import-graph",
+      "name": {
+        "default": "芈Import Graph·dsh移植",
+        "zh-CN": "芈导入依赖图·dsh移植"
+      },
+      "description": {
+        "default": "Index JS/TS/Python imports and symbols into a local dependency graph, then query dependencies and change impact.",
+        "zh-CN": "把 JS/TS/Python 的 import 与符号索引成本地依赖图，并查询依赖关系与改动影响面。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
