@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.agent-memory",
+      "name": {
+        "default": "芈Agent Memory·dsh移植",
+        "zh-CN": "芈编码代理持久记忆·dsh移植"
+      },
+      "description": {
+        "default": "Persistent local memory for coding agents with weighted search, tags, and explicit deletion confirmation.",
+        "zh-CN": "面向编码代理的本地持久记忆库，支持加权检索、标签过滤与确认后遗忘。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
