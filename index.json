@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.deck-forge",
+      "name": {
+        "default": "芈Deck Forge·dsh移植",
+        "zh-CN": "芈PPTX 构建与版式校验·dsh移植"
+      },
+      "description": {
+        "default": "Build a real editable .pptx from a JSON deck spec, lint text overflow before rendering, and read the deck back.",
+        "zh-CN": "用 JSON 规格生成真正的可编辑 .pptx（自建 OOXML + ZIP），渲染前做溢出与红线校验，并能回读校验。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
