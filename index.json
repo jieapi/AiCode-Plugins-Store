@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.dsh-catalog",
+      "name": {
+        "default": "芈DSH Catalog·dsh移植",
+        "zh-CN": "芈DSH 插件精选目录·dsh移植"
+      },
+      "description": {
+        "default": "Search and inspect a static snapshot of the awesome-dsh-plugin community catalog.",
+        "zh-CN": "搜索和查看 awesome-dsh-plugin 社区榜单的本地静态快照。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
