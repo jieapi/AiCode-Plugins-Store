@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.diff-viewer",
+      "name": {
+        "default": "芈Diff Viewer·dsh移植",
+        "zh-CN": "芈差异查看与补丁·dsh移植"
+      },
+      "description": {
+        "default": "Compute unified diffs, render self-contained split/unified HTML diff cards, and apply patches back with verification.",
+        "zh-CN": "计算 unified diff、渲染自包含的并排/统一差异卡片、并把补丁干净应用回去以验证一致性。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
