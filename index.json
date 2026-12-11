@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.geml",
+      "name": {
+        "default": "芈GEML Blocks·dsh移植",
+        "zh-CN": "芈GEML 块文档引擎·dsh移植"
+      },
+      "description": {
+        "default": "Parse, lint and edit GEML-style block documents with standard verbs, verified by re-parsing the result.",
+        "zh-CN": "解析、校验并用标准动词编辑 GEML 风格的块文档，输出结果会重新解析复检。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
