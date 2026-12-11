@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.answer-html",
+      "name": {
+        "default": "芈Answer HTML·dsh移植",
+        "zh-CN": "芈HTML 问答报告·dsh移植"
+      },
+      "description": {
+        "default": "Render a Markdown subset into a readable, self-contained HTML report with light and dark themes.",
+        "zh-CN": "将 Markdown 子集渲染为排版良好的自包含 HTML 报告，支持深浅主题。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
