@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.excalidraw-canvas",
+      "name": {
+        "default": "芈Excalidraw Canvas·dsh移植",
+        "zh-CN": "芈Excalidraw 画布生成·dsh移植"
+      },
+      "description": {
+        "default": "Turn a Markdown outline into an editable Excalidraw scene: real elements, bound text and bound arrows, verified before writing.",
+        "zh-CN": "把 Markdown 大纲转成可编辑的 Excalidraw 场景：真实元素、绑定文本与绑定箭头，写盘前先自检。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
