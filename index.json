@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.deliverable-basket",
+      "name": {
+        "default": "芈Deliverable Basket·dsh移植",
+        "zh-CN": "芈交付物篮子·dsh移植"
+      },
+      "description": {
+        "default": "Collect deliverables from local directories, diff two versions line by line, and pack a real CRC-checked zip.",
+        "zh-CN": "从本地目录盘点交付物，逐行对比两版差异，并打出经 CRC 回读校验的真 zip 包。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
