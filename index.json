@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.fs-encoding",
+      "name": {
+        "default": "芈FS Encoding Guard·dsh移植",
+        "zh-CN": "芈文件编码守护·dsh移植"
+      },
+      "description": {
+        "default": "Detect non-UTF-8 file encodings and BOMs, read such files without corrupting them, and convert them to UTF-8 with a backup.",
+        "zh-CN": "检测文件的非 UTF-8 编码与 BOM，以正确编码读取文件内容，并在保留备份的前提下转换为 UTF-8。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
