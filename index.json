@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.context-prune",
+      "name": {
+        "default": "芈Context Prune·dsh移植",
+        "zh-CN": "芈上下文剪枝与召回·dsh移植"
+      },
+      "description": {
+        "default": "Deterministically prune long tool results by entity labels, keep the raw text for verbatim recall.",
+        "zh-CN": "按实体标签确定性地剪枝冗长的工具结果，原文逐字留存以便按 ID 召回。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
