@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.file-snap",
+      "name": {
+        "default": "芈File Snap·dsh移植",
+        "zh-CN": "芈本地文件快照回滚·dsh移植"
+      },
+      "description": {
+        "default": "Git-free local file snapshots: capture a workspace tree, diff it against disk, roll back, and undo the rollback.",
+        "zh-CN": "无需 Git 的本地文件快照：抓取工作区目录、与磁盘对比差异、回滚到快照，并可撤销本次回滚。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
