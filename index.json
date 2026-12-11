@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.hash-edit",
+      "name": {
+        "default": "芈Hash Edit·dsh移植",
+        "zh-CN": "芈哈希锚点编辑·dsh移植"
+      },
+      "description": {
+        "default": "Hash-anchored read/edit/undo for text files: edits are rejected when the file changed since it was read.",
+        "zh-CN": "文本文件的哈希锚点读/改/撤销：读取后文件若被改动，编辑锚点立即失效并被拒绝。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
