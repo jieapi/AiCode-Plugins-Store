@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.cad-lite",
+      "name": {
+        "default": "芈CAD Lite·dsh移植",
+        "zh-CN": "芈二维制图·dsh移植"
+      },
+      "description": {
+        "default": "Deterministic 2D drafting: validate shape specs, compute length/area/bounding box, and export SVG plus DXF R12.",
+        "zh-CN": "确定性二维制图：校验图形规格、计算长度/面积/包围盒，并导出 SVG 与 DXF R12。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
