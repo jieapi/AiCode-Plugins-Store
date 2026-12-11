@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.agent-guard",
+      "name": {
+        "default": "芈Agent Guard·dsh移植",
+        "zh-CN": "芈可回滚隔离与审计·dsh移植"
+      },
+      "description": {
+        "default": "Make destructive agent file operations reversible: quarantine instead of delete, verify on restore, hash-chained audit.",
+        "zh-CN": "把代理的破坏性文件操作改成可回滚：隔离代替删除、恢复前校验哈希、哈希链审计。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
