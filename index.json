@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.diff-approval",
+      "name": {
+        "default": "芈Diff Approval·dsh移植",
+        "zh-CN": "芈改动分块审批·dsh移植"
+      },
+      "description": {
+        "default": "Review edits as block-level diffs, keep or revert individual blocks, and roll a write back with snapshots.",
+        "zh-CN": "把改动拆成可审阅的分块 diff，逐块保留或回退，写入前自动快照以支持回滚。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
