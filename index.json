@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.eval-harness",
+      "name": {
+        "default": "芈Regression Eval Harness·dsh移植",
+        "zh-CN": "芈回归评测门禁·dsh移植"
+      },
+      "description": {
+        "default": "Deterministic regression harness: declarative case checks produce PASS/WARN/FAIL, baselines are stored locally and a gate flags per-case regressions and score drops.",
+        "zh-CN": "确定性回归评测：声明式用例检查产出 PASS/WARN/FAIL，本地保存基线，门禁按用例回退与分数下降给出通过/拦截。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
