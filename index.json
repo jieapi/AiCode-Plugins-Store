@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.hongtou",
+      "name": {
+        "default": "芈Hongtou Document·dsh移植",
+        "zh-CN": "芈红头公文排版·dsh移植"
+      },
+      "description": {
+        "default": "Render a structured Chinese official document into Word 2003 XML with deterministic layout, then read it back.",
+        "zh-CN": "把结构化的中文红头公文渲染成 Word 2003 XML（版式确定性），并可回读校验字号、颜色与对齐。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
