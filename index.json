@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.honcho-lite",
+      "name": {
+        "default": "芈Honcho Lite·dsh移植",
+        "zh-CN": "芈用户画像记忆·dsh移植"
+      },
+      "description": {
+        "default": "Stateful user-profile memory built from session observations, with injectable context and confirmed reset.",
+        "zh-CN": "从会话观察构建有状态用户画像，生成可注入上下文，并支持确认后重置。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
