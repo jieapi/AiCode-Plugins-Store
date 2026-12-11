@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.edit-diff",
+      "name": {
+        "default": "芈Quality Diff·dsh移植",
+        "zh-CN": "芈质量 diff·dsh移植"
+      },
+      "description": {
+        "default": "Line-level diff with duplicate suppression and inline character highlighting, rendered as a self-contained diff card.",
+        "zh-CN": "行级 diff：去重两侧相同内容、逐字符高亮差异，并输出自包含 diff 卡片。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
