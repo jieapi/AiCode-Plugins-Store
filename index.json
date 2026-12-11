@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.data-backup",
+      "name": {
+        "default": "芈Data Backup·dsh移植",
+        "zh-CN": "芈本地备份与脱敏·dsh移植"
+      },
+      "description": {
+        "default": "One-command local tar.gz snapshot, listing, confirm-gated restore and credential masking, with no network access.",
+        "zh-CN": "一条命令做本地 tar.gz 快照、清单查看、确认后恢复与凭据脱敏，全程不联网。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
