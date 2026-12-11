@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.deltabox-lite",
+      "name": {
+        "default": "芈Deltabox Lite·dsh移植",
+        "zh-CN": "芈Deltabox 文件沙箱·dsh移植"
+      },
+      "description": {
+        "default": "Filesystem sandbox for agents: snapshot a directory, diff it, then commit or abort the changes.",
+        "zh-CN": "给 Agent 用的文件沙箱：对目录做快照，实时对比改动，然后提交或一键回滚。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
