@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.l10n-kit",
+      "name": {
+        "default": "芈L10n Kit·dsh移植",
+        "zh-CN": "芈本地化工具箱·dsh移植"
+      },
+      "description": {
+        "default": "Localization workbench: merge translation catalogs with a diff report, fix Russian/Chinese typography, and convert mistyped ЙЦУКЕН↔QWERTY keyboard layout.",
+        "zh-CN": "本地化工具箱：词条目录合并与差异报告、俄文/中文排版修正、ЙЦУКЕН↔QWERTY 键盘布局误输纠正。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
