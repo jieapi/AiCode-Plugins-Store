@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.hub-resolver",
+      "name": {
+        "default": "芈Hub Resolver·dsh移植",
+        "zh-CN": "芈插件清单校验与版本求解·dsh移植"
+      },
+      "description": {
+        "default": "Offline validation of plugin manifests plus semantic-version constraint resolution over local plugins.",
+        "zh-CN": "离线校验插件清单，并在本地已安装插件上求解语义化版本约束。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
