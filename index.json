@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.change-review",
+      "name": {
+        "default": "芈Change Review·dsh移植",
+        "zh-CN": "芈改动审查·dsh移植"
+      },
+      "description": {
+        "default": "Track local file snapshots and review changes with a real LCS line diff: unified hunks with context, per-session isolation, churn summary with deleted/modified detection.",
+        "zh-CN": "本地快照 + 真实 LCS 行差分：给 unified hunk 与上下文、按会话隔离、输出含删除/修改状态的变更汇总。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
