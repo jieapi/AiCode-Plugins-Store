@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.doc-extract",
+      "name": {
+        "default": "芈Document Extractor·dsh移植",
+        "zh-CN": "芈文档转 Markdown·dsh移植"
+      },
+      "description": {
+        "default": "Sniff local document types by magic bytes and convert DOCX/XLSX/PPTX/PDF/HTML/CSV to Markdown without any external service.",
+        "zh-CN": "按魔数识别本地文档类型，并把 DOCX/XLSX/PPTX/PDF/HTML/CSV 转成 Markdown，不依赖任何外部服务。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
