@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.knit",
+      "name": {
+        "default": "芈Knit·dsh移植",
+        "zh-CN": "芈工作区上下文检索·dsh移植"
+      },
+      "description": {
+        "default": "Task-aware local workspace retrieval: BM25 index over text files, ranked file/line hits, and index freshness checks. No model calls, no network.",
+        "zh-CN": "任务感知的本地工作区检索：文本文件 BM25 索引、按文件与行号返回命中、索引新鲜度检测。零模型调用、零网络。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
