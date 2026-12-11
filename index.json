@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.history-search",
+      "name": {
+        "default": "芈History Search·dsh移植",
+        "zh-CN": "芈长对话检索·dsh移植"
+      },
+      "description": {
+        "default": "Build a local index over long conversation exports (JSONL or text), search with context and read windows around any hit.",
+        "zh-CN": "为长对话导出（JSONL 或纯文本）建立本地索引，支持带上下文检索与定位读取。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
