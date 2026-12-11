@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.doc-library",
+      "name": {
+        "default": "芈Doc Library·dsh移植",
+        "zh-CN": "芈本地文档库·dsh移植"
+      },
+      "description": {
+        "default": "Local document knowledge base: chunk documents, BM25 keyword retrieval with diversity re-ranking, relevance filtering and citation-aware context assembly.",
+        "zh-CN": "本地文档知识库：切块入库、BM25 关键词检索 + 多样性重排、相关性过滤与带引用的上下文组装。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
