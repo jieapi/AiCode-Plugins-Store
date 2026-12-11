@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.context-insight",
+      "name": {
+        "default": "芈Context Insight·dsh移植",
+        "zh-CN": "芈上下文洞察·dsh移植"
+      },
+      "description": {
+        "default": "Analyze context composition, duplicates, token cost, budgets, and changes between snapshots.",
+        "zh-CN": "分析上下文组成、重复内容、token 成本、预算裁剪与快照变化。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
