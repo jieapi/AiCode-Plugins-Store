@@ -688,6 +688,25 @@
         "ui"
       ],
       "version": "1.0.3"
+    },
+    {
+      "id": "dshport.cache-billing",
+      "name": {
+        "default": "芈Cache Billing·dsh移植",
+        "zh-CN": "芈缓存账单·dsh移植"
+      },
+      "description": {
+        "default": "Itemized token billing with cache hit/miss and peak/off-peak pricing for local usage records.",
+        "zh-CN": "按缓存命中/未命中与峰谷时段对本地用量记录逐条计价，输出现金额明细与分组账单。"
+      },
+      "author": "dshport",
+      "repository": "https://github.com/1014411313/spoof-proxy",
+      "homepage": "https://github.com/1014411313/spoof-proxy",
+      "license": "MIT",
+      "tags": [
+        "tool"
+      ],
+      "version": "1.0.2"
     }
   ]
 }
