@@ -2,7 +2,7 @@
 
 ## 概述
 
-本仓库的 `main` 分支维护 `index.json`，用于描述可用插件及其发布信息。GitHub Actions 每天北京时间 04:00 采集公开数据，把最新榜单 `stats.json` 和采集状态 `stats-state.json` 一起发布到 `data` 分支。
+本仓库的 `main` 分支维护 `index.json`，用于描述可用插件及其发布信息。GitHub Actions 每天北京时间 04:17 采集公开数据，把最新榜单 `stats.json` 和采集状态 `stats-state.json` 一起发布到 `data` 分支。
 
 插件源码与安装包不存放在本仓库。插件可以分别维护在独立仓库，也可以由多个插件共享一个 GitHub monorepo；每个插件通过源码仓库的 Release 发布自己的安装包。
 
@@ -109,7 +109,7 @@
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
 | `schema_version` | integer | 排行格式版本，固定为 `3` |
-| `generated_at` | string | 采样时间，UTC ISO 8601（如 `2026-12-11T20:00:00Z`） |
+| `generated_at` | string | 采样时间，UTC ISO 8601（如 `2026-12-11T20:17:00Z`） |
 | `periods` | array | 本榜单剩余的 1–4 个时段，按 `starts_at` 升序；各含时段 UTC 开始时间和有序的 0–4 个 `recommendations` 插件 ID |
 | `plugins` | object | 以插件 `id` 为键的排行条目 |
 
