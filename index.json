@@ -666,7 +666,7 @@
         "integration",
         "tool"
       ],
-      "version": "0.4.1",
+      "version": "0.4.2",
       "min_plugin_api_version": "1.0.0"
     },
     {
