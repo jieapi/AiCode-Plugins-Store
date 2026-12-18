@@ -815,29 +815,6 @@
       "min_plugin_api_version": "1.0.0"
     },
     {
-      "id": "wxichen.bohrium-gateway",
-      "name": {
-        "default": "Bohrium Gateway (Fixed)",
-        "zh-CN": "Bohrium 网关（修）"
-      },
-      "description": {
-        "default": "Connect a Bohrium account pool to AiCode: registers a local OpenAI-compatible model gateway backed by web-session direct model calls (scix/llm), supports WeChat QR, phone code, email code and password login via the embedded official login page, and credential import. Bohrium currently only keeps the newcomer bonus quota: daily tasks, the Windows 10000 client photon benefit, the 7-item novice tasks and invite activities are closed; the official model gateway API Key now only works with account balance.",
-        "zh-CN": "把 Bohrium（玻尔）账号池接入 AiCode：注册本地 OpenAI 兼容模型网关（官方 API Key 现仅能使用账户余额，已改为网页登录态直调会话模型），登录页内嵌官方登录页，支持微信扫码、手机号验证码、邮箱验证码、账号密码登录及凭证导入。Bohrium 官方当前只保留新人赠送额度，每日任务、Windows 客户端 10000 光子、 7 项新手任务与邀请活动均已关闭；本插件不包含邀请码绑定。"
-      },
-      "author": "wxichen",
-      "repository": "https://github.com/wxichen/aicode-plugins",
-      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/bohrium-gateway/icons/icon.png",
-      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/bohrium-gateway",
-      "license": "MIT",
-      "tags": [
-        "provider",
-        "integration",
-        "ui"
-      ],
-      "version": "1.0.12",
-      "min_plugin_api_version": "1.0.0"
-    },
-    {
       "id": "vanta.niang",
       "name": {
         "default": "Vanta Niang",
