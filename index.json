@@ -741,13 +741,14 @@
       "author": "lianghuan2191-hub",
       "repository": "https://github.com/lianghuan2191-hub/aicode-xiaoshuogonfan",
       "homepage": "https://github.com/lianghuan2191-hub/aicode-xiaoshuogonfan",
+      "logo": "https://raw.githubusercontent.com/lianghuan2191-hub/aicode-xiaoshuogonfan/main/chapter-workshop/icons/novel-workshop.png",
       "license": "MIT",
       "tags": [
         "skill",
         "ui",
         "tool"
       ],
-      "version": "1.2.1",
+      "version": "1.3.0",
       "min_plugin_api_version": "1.0.0"
     },
     {
