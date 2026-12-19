@@ -712,11 +712,11 @@
       "id": "losting886.music",
       "name": {
         "default": "Cloud Music",
-        "zh-CN": "云音乐"
+        "zh-CN": "云音乐 · 2.0"
       },
       "description": {
-        "default": "A netease cloud music player inside AiCode: search, rankings, playlists, albums, favorites, downloads with local playback, comments, full-screen lyrics with glow effects, six themes, and a draggable in-app floating lyric bar. QR login and playback position memory included.",
-        "zh-CN": "在 AiCode 内听网易云音乐：搜索、榜单、歌单、专辑、收藏、下载与本地播放、评论、全屏发光歌词、六套主题，以及可拖动的应用内悬浮歌词条。支持扫码登录与播放位置记忆。"
+        "default": "A full NetEase Cloud Music player inside AiCode 2.0: immersive lyrics page that recolors itself from the album cover, a draggable system-overlay lyric bar that stays on top of other apps, spectrum visualizer, playlists, rankings, albums, artists, comments, downloads, QR login, sleep timer, listening report, 100+ options and 150+ animations.",
+        "zh-CN": "在 AiCode 里听网易云音乐 2.0：歌词页根据专辑封面取色自动换肤、可拖动的系统悬浮歌词窗（显示在其他应用上层）、频谱可视化、歌单/榜单/专辑/歌手/评论/下载/扫码登录、定时关闭、听歌报告，100+ 项功能与 150+ 处动效。"
       },
       "author": "losting886",
       "repository": "https://github.com/losting886/cloud-music",
@@ -726,7 +726,7 @@
         "ui",
         "tool"
       ],
-      "version": "1.6.1"
+      "version": "2.0.0"
     },
     {
       "id": "lianghuan2191-hub.novel-workshop",
