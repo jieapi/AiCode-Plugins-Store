@@ -876,6 +876,28 @@
         "ui"
       ],
       "version": "1.2.0"
+    },
+    {
+      "id": "wxichen.perks",
+      "name": {
+        "default": "Free Model Perks",
+        "zh-CN": "免费模型福利"
+      },
+      "description": {
+        "default": "Curated free model perks in one place: limited-time web chat offers, free OpenAI-compatible APIs with one-tap provider import, and sign-up rewards with countdowns. The perk list updates remotely without reinstalling the plugin, and expiry states are always computed in Beijing time.",
+        "zh-CN": "汇总能免费白嫖的模型福利：网页限免体验、可直接导入的免费 API、自行注册领取的福利，带截止倒计时。福利清单支持远程更新，不用重新安装插件；到期状态统一按北京时间计算。"
+      },
+      "author": "wxichen",
+      "repository": "https://github.com/wxichen/aicode-plugins",
+      "logo": "https://raw.githubusercontent.com/wxichen/aicode-plugins/main/perks/assets/icon.png",
+      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/perks",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "provider"
+      ],
+      "version": "1.0.4",
+      "min_plugin_api_version": "1.0.0"
     }
   ]
 }
