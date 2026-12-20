@@ -896,7 +896,7 @@
         "ui",
         "provider"
       ],
-      "version": "1.0.8",
+      "version": "1.0.9",
       "min_plugin_api_version": "1.0.0"
     }
   ]
