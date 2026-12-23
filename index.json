@@ -906,8 +906,8 @@
         "zh-CN": "工作流面板"
       },
       "description": {
-        "default": "Build and run node-based workflows mixing shell commands, AI prompts, conditions, logic and extraction nodes, with AI CRUD tools and a workflow development skill.",
-        "zh-CN": "在项目工具抽屉里用节点画布编排并运行由 Shell、AI、条件、逻辑与运算节点组成的工作流，并提供 AI 管理工作流工具与开发 Skill。"
+        "default": "Build and run node-based workflows mixing shell commands, AI prompts, conditions, logic and extraction nodes. Runs in a resident background runtime with manual, scheduled and event triggers, plus AI CRUD tools and a workflow development skill.",
+        "zh-CN": "在侧栏工作流面板中用节点画布编排并后台运行由 Shell、AI、条件、逻辑与运算节点组成的工作流，支持定时/事件触发、并行运行、撤销重做与 AI 管理工作流工具。"
       },
       "author": "xixia666",
       "repository": "https://github.com/xixia666/workflow-panel",
@@ -918,7 +918,7 @@
         "tool",
         "ui"
       ],
-      "version": "1.9.8",
+      "version": "2.0.0",
       "min_plugin_api_version": "1.0.0"
     },
     {
