@@ -884,8 +884,8 @@
         "zh-CN": "免费模型福利"
       },
       "description": {
-        "default": "Curated free model perks in one place: limited-time web chat offers, free OpenAI-compatible APIs with one-tap provider import, a built-in local gateway for the QuWork free model offer (phone login, invite-code binding, automatic provider sync), and sign-up rewards with countdowns. The perk list updates remotely without reinstalling the plugin, and new perks pop a top tip; expiry states are computed in Beijing time.",
-        "zh-CN": "汇总能免费白嫖的模型福利：网页限免体验、可直接导入的免费 API、QuWork 免费模型本地网关（手机号登录、自动绑定邀请码、自动同步提供商）、自行注册领取的福利，带截止倒计时。福利清单支持远程更新，不用重新安装插件，有新增福利会弹出顶部提示；到期状态按北京时间计算。"
+        "default": "Curated free model perks in one place: limited-time web chat offers, free OpenAI-compatible APIs with one-tap provider import, a built-in local gateway for the QuWork free model offer (phone login, multi-account, WeChat binding, daily auto check-in, invite-code binding, automatic provider sync), and sign-up rewards with countdowns. The perk list updates remotely without reinstalling the plugin, and new perks pop a system notification; expiry states are computed in Beijing time.",
+        "zh-CN": "汇总能免费白嫖的模型福利：网页限免体验、可直接导入的免费 API、QuWork 免费模型本地网关（手机号登录、多账号、绑定微信、每日自动签到、绑定邀请码、自动同步提供商）、自行注册领取的福利，带截止倒计时。福利清单支持远程更新，不用重新安装插件，有新增福利会弹系统通知；到期状态按北京时间计算。"
       },
       "author": "wxichen",
       "repository": "https://github.com/wxichen/aicode-plugins",
@@ -896,7 +896,7 @@
         "ui",
         "provider"
       ],
-      "version": "1.1.0",
+      "version": "1.2.0",
       "min_plugin_api_version": "1.0.0"
     },
     {
