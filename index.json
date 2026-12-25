@@ -543,7 +543,7 @@
         "tool",
         "integration"
       ],
-      "version": "1.6.2",
+      "version": "1.6.3",
       "min_plugin_api_version": "1.0.0"
     },
     {
