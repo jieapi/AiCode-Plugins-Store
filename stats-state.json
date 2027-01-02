@@ -1,0 +1,1945 @@
+{
+  "generated_at": "2027-01-02T01:13:41Z",
+  "schema_version": 3,
+  "state": {
+    "metrics": {
+      "adcc.mmsp-bridge": {
+        "downloads": 367,
+        "released_at": "2026-12-13T05:01:23Z",
+        "stars": 0
+      },
+      "aiverse.qq-bot": {
+        "downloads": 477,
+        "released_at": "2026-12-15T05:34:33Z",
+        "stars": 5
+      },
+      "aiverse.scientific-mode": {
+        "downloads": 617,
+        "released_at": "2026-12-23T14:56:45Z",
+        "stars": 5
+      },
+      "arsnyeon.ds-harness-remote": {
+        "downloads": 579,
+        "released_at": "2026-12-29T03:49:08Z",
+        "stars": 0
+      },
+      "ds.pojia": {
+        "downloads": 773,
+        "released_at": "2026-12-01T14:46:59Z",
+        "stars": 1
+      },
+      "dsh.purge": {
+        "downloads": 2436,
+        "released_at": "2026-11-27T16:57:33Z",
+        "stars": 2
+      },
+      "jieapi.backup-helper": {
+        "downloads": 668,
+        "released_at": "2026-11-27T18:03:18Z",
+        "stars": 3
+      },
+      "jieapi.cpa-gateway": {
+        "downloads": 950,
+        "released_at": "2026-12-23T15:26:57Z",
+        "stars": 3
+      },
+      "jieapi.desktop-pet": {
+        "downloads": 801,
+        "released_at": "2026-11-27T14:31:46Z",
+        "stars": 3
+      },
+      "jieapi.github": {
+        "downloads": 949,
+        "released_at": "2026-11-28T08:52:58Z",
+        "stars": 3
+      },
+      "jieapi.kilo-gateway": {
+        "downloads": 711,
+        "released_at": "2026-12-23T15:26:06Z",
+        "stars": 3
+      },
+      "jieapi.kotlin-kit": {
+        "downloads": 109,
+        "released_at": "2026-12-30T06:07:15Z",
+        "stars": 3
+      },
+      "jieapi.lm-fingerprint": {
+        "downloads": 1013,
+        "released_at": "2026-12-16T15:54:52Z",
+        "stars": 3
+      },
+      "jieapi.magpie-gateway": {
+        "downloads": 903,
+        "released_at": "2026-12-23T15:27:03Z",
+        "stars": 3
+      },
+      "jieapi.newapi-gateway": {
+        "downloads": 1059,
+        "released_at": "2026-12-23T15:27:04Z",
+        "stars": 3
+      },
+      "jieapi.plugin-guide": {
+        "downloads": 811,
+        "released_at": "2026-11-27T17:51:53Z",
+        "stars": 3
+      },
+      "jieapi.remote-ports": {
+        "downloads": 814,
+        "released_at": "2026-11-27T14:31:51Z",
+        "stars": 3
+      },
+      "jieapi.vue-language": {
+        "downloads": 1035,
+        "released_at": "2026-12-02T15:36:34Z",
+        "stars": 3
+      },
+      "jinghan.spoof-proxy": {
+        "downloads": 720,
+        "released_at": "2026-11-27T16:57:33Z",
+        "stars": 2
+      },
+      "kilon.agent-vscreen": {
+        "downloads": 154,
+        "released_at": "2026-12-26T19:41:04Z",
+        "stars": 0
+      },
+      "larou.toolkit": {
+        "downloads": 588,
+        "released_at": "2026-12-10T17:20:22Z",
+        "stars": 0
+      },
+      "lcs.mcp-market": {
+        "downloads": 898,
+        "released_at": "2026-11-27T16:57:33Z",
+        "stars": 2
+      },
+      "lcs.skill-market": {
+        "downloads": 293,
+        "released_at": "2026-11-27T16:57:33Z",
+        "stars": 2
+      },
+      "lcs.workbuddy": {
+        "downloads": 791,
+        "released_at": "2026-11-27T16:57:33Z",
+        "stars": 2
+      },
+      "lianghuan2191-hub.checkin-gateway": {
+        "downloads": 416,
+        "released_at": "2027-01-01T10:35:35Z",
+        "stars": 0
+      },
+      "lianghuan2191-hub.free-media": {
+        "downloads": 173,
+        "released_at": "2026-12-24T15:48:12Z",
+        "stars": 0
+      },
+      "lianghuan2191-hub.novel-workshop": {
+        "downloads": 412,
+        "released_at": "2026-12-27T03:03:24Z",
+        "stars": 1
+      },
+      "lianghuan2191-hub.qiguang-ui": {
+        "downloads": 224,
+        "released_at": "2026-12-22T19:08:12Z",
+        "stars": 0
+      },
+      "local.relay-spoof": {
+        "downloads": 643,
+        "released_at": "2026-11-30T16:14:40Z",
+        "stars": 0
+      },
+      "local.session-rollover": {
+        "downloads": 832,
+        "released_at": "2026-11-29T21:16:49Z",
+        "stars": 0
+      },
+      "losting886.music": {
+        "downloads": 498,
+        "released_at": "2026-12-20T00:33:29Z",
+        "stars": 0
+      },
+      "losting886.shortflow": {
+        "downloads": 438,
+        "released_at": "2026-12-27T01:02:35Z",
+        "stars": 0
+      },
+      "losting886.toybox": {
+        "downloads": 120,
+        "released_at": "2026-12-27T01:14:36Z",
+        "stars": 0
+      },
+      "mi.design-studio": {
+        "downloads": 140,
+        "released_at": "2026-12-28T12:11:41Z",
+        "stars": 1
+      },
+      "mi.spoof-proxy": {
+        "downloads": 965,
+        "released_at": "2027-01-01T10:53:38Z",
+        "stars": 1
+      },
+      "mira-dawn.dsh-purge": {
+        "downloads": 669,
+        "released_at": "2026-12-05T13:15:32Z",
+        "stars": 1
+      },
+      "mo-557.aicode-miyou-pet": {
+        "downloads": 386,
+        "released_at": "2026-12-07T17:34:47Z",
+        "stars": 0
+      },
+      "mo-557.container-space-manager": {
+        "downloads": 163,
+        "released_at": "2026-12-27T09:15:42Z",
+        "stars": 0
+      },
+      "plan.planfirst": {
+        "downloads": 757,
+        "released_at": "2026-12-05T12:10:14Z",
+        "stars": 6
+      },
+      "qiutian.limit-fallback": {
+        "downloads": 513,
+        "released_at": "2026-12-01T11:55:41Z",
+        "stars": 0
+      },
+      "qiutian.xingchi-relay": {
+        "downloads": 777,
+        "released_at": "2026-12-30T01:05:51Z",
+        "stars": 0
+      },
+      "qwq416.teamwork": {
+        "downloads": 290,
+        "released_at": "2026-12-29T04:36:19Z",
+        "stars": 0
+      },
+      "raccoon.gateway": {
+        "downloads": 806,
+        "released_at": "2026-11-27T16:57:33Z",
+        "stars": 2
+      },
+      "sensenova.gateway": {
+        "downloads": 621,
+        "released_at": "2026-11-27T16:57:33Z",
+        "stars": 2
+      },
+      "vanta.gateway": {
+        "downloads": 320,
+        "released_at": "2026-12-27T01:51:25Z",
+        "stars": 44
+      },
+      "vanta.niang": {
+        "downloads": 144,
+        "released_at": "2026-12-16T10:25:31Z",
+        "stars": 5
+      },
+      "wxichen.artex-ops": {
+        "downloads": 234,
+        "released_at": "2026-12-25T07:50:13Z",
+        "stars": 5
+      },
+      "wxichen.dsh-pet": {
+        "downloads": 1512,
+        "released_at": "2026-12-29T23:12:51Z",
+        "stars": 5
+      },
+      "wxichen.guizang-design": {
+        "downloads": 1720,
+        "released_at": "2026-12-29T23:13:35Z",
+        "stars": 5
+      },
+      "wxichen.imbridge": {
+        "downloads": 587,
+        "released_at": "2026-12-30T12:55:39Z",
+        "stars": 5
+      },
+      "wxichen.memory": {
+        "downloads": 537,
+        "released_at": "2026-12-29T23:15:21Z",
+        "stars": 5
+      },
+      "wxichen.perks": {
+        "downloads": 552,
+        "released_at": "2026-12-31T06:49:40Z",
+        "stars": 5
+      },
+      "wxichen.yunget": {
+        "downloads": 692,
+        "released_at": "2026-12-29T23:13:43Z",
+        "stars": 5
+      },
+      "xixia666.workflow-panel": {
+        "downloads": 191,
+        "released_at": "2026-12-23T17:44:27Z",
+        "stars": 0
+      }
+    },
+    "recommendation": {
+      "checkpoints": {
+        "2027-01-01T20:00:00Z": {
+          "debt": {
+            "adcc.mmsp-bridge": "473027/1000000",
+            "aiverse.qq-bot": "95017/500000",
+            "aiverse.scientific-mode": "1706/15625",
+            "arsnyeon.ds-harness-remote": "-3447/62500",
+            "ds.pojia": "-341589/1000000",
+            "dsh.purge": "-657143/1000000",
+            "jieapi.backup-helper": "9417/20000",
+            "jieapi.cpa-gateway": "42447/125000",
+            "jieapi.desktop-pet": "-6059/100000",
+            "jieapi.github": "444247/1000000",
+            "jieapi.kilo-gateway": "-20289/125000",
+            "jieapi.kotlin-kit": "-377269/1000000",
+            "jieapi.lm-fingerprint": "-1051/250000",
+            "jieapi.magpie-gateway": "-349191/1000000",
+            "jieapi.newapi-gateway": "-188151/500000",
+            "jieapi.plugin-guide": "389287/1000000",
+            "jieapi.remote-ports": "-370199/1000000",
+            "jieapi.vue-language": "-4893/31250",
+            "jinghan.spoof-proxy": "-2381/31250",
+            "kilon.agent-vscreen": "99737/200000",
+            "larou.toolkit": "17287/100000",
+            "lcs.mcp-market": "-67187/500000",
+            "lcs.skill-market": "49269/500000",
+            "lcs.workbuddy": "129673/250000",
+            "lianghuan2191-hub.checkin-gateway": "-324511/1000000",
+            "lianghuan2191-hub.free-media": "48213/125000",
+            "lianghuan2191-hub.novel-workshop": "-28223/500000",
+            "lianghuan2191-hub.qiguang-ui": "-160649/500000",
+            "local.relay-spoof": "-155559/500000",
+            "local.session-rollover": "-437739/1000000",
+            "losting886.music": "-11967/1000000",
+            "losting886.shortflow": "-30821/1000000",
+            "losting886.toybox": "99079/200000",
+            "mi.design-studio": "16051/50000",
+            "mi.spoof-proxy": "509279/1000000",
+            "mira-dawn.dsh-purge": "-100853/250000",
+            "mo-557.aicode-miyou-pet": "11873/100000",
+            "mo-557.container-space-manager": "-448841/1000000",
+            "plan.planfirst": "39723/200000",
+            "qiutian.limit-fallback": "6679/20000",
+            "qiutian.xingchi-relay": "138697/1000000",
+            "qwq416.teamwork": "5763/200000",
+            "raccoon.gateway": "-43511/100000",
+            "sensenova.gateway": "118321/250000",
+            "vanta.gateway": "27863/200000",
+            "vanta.niang": "142427/1000000",
+            "wxichen.artex-ops": "3239/100000",
+            "wxichen.dsh-pet": "342857/1000000",
+            "wxichen.guizang-design": "3801/10000",
+            "wxichen.imbridge": "-325389/1000000",
+            "wxichen.memory": "-87727/250000",
+            "wxichen.perks": "-423529/1000000",
+            "wxichen.yunget": "104329/250000",
+            "xixia666.workflow-panel": "3181/100000"
+          },
+          "pending": []
+        },
+        "2027-01-02T02:00:00Z": {
+          "debt": {
+            "adcc.mmsp-bridge": "-138709657/309000000",
+            "aiverse.qq-bot": "41047753/154500000",
+            "aiverse.scientific-mode": "1706/15625",
+            "arsnyeon.ds-harness-remote": "416629/38625000",
+            "ds.pojia": "-78426001/309000000",
+            "dsh.purge": "-657143/1000000",
+            "jieapi.backup-helper": "3332353/6180000",
+            "jieapi.cpa-gateway": "8393999/19312500",
+            "jieapi.desktop-pet": "113423/10300000",
+            "jieapi.github": "168647323/309000000",
+            "jieapi.kilo-gateway": "-198223/3218750",
+            "jieapi.kotlin-kit": "-28983707/103000000",
+            "jieapi.lm-fingerprint": "7331491/77250000",
+            "jieapi.magpie-gateway": "-84025019/309000000",
+            "jieapi.newapi-gateway": "-47326159/154500000",
+            "jieapi.plugin-guide": "142664683/309000000",
+            "jieapi.remote-ports": "-28005497/103000000",
+            "jieapi.vue-language": "-2594623/38625000",
+            "jinghan.spoof-proxy": "541459/38625000",
+            "kilon.agent-vscreen": "-25856267/61800000",
+            "larou.toolkit": "8329183/30900000",
+            "lcs.mcp-market": "-2232761/51500000",
+            "lcs.skill-market": "26161621/154500000",
+            "lcs.workbuddy": "-10424931/25750000",
+            "lianghuan2191-hub.checkin-gateway": "-71148899/309000000",
+            "lianghuan2191-hub.free-media": "739883/1609375",
+            "lianghuan2191-hub.novel-workshop": "1155531/51500000",
+            "lianghuan2191-hub.qiguang-ui": "-36203041/154500000",
+            "local.relay-spoof": "-35755231/154500000",
+            "local.session-rollover": "-106636351/309000000",
+            "losting886.music": "7892399/103000000",
+            "losting886.shortflow": "16601311/309000000",
+            "losting886.toybox": "-26209589/61800000",
+            "mi.design-studio": "6278509/15450000",
+            "mi.spoof-proxy": "509279/1000000",
+            "mira-dawn.dsh-purge": "-8231609/25750000",
+            "mo-557.aicode-miyou-pet": "5681257/30900000",
+            "mo-557.container-space-manager": "-110316869/309000000",
+            "plan.planfirst": "18299407/61800000",
+            "qiutian.limit-fallback": "825437/2060000",
+            "qiutian.xingchi-relay": "74482373/309000000",
+            "qwq416.teamwork": "7955767/61800000",
+            "raccoon.gateway": "-3594133/10300000",
+            "sensenova.gateway": "42342439/77250000",
+            "vanta.gateway": "4294889/20600000",
+            "vanta.niang": "21294981/103000000",
+            "wxichen.artex-ops": "1171117/10300000",
+            "wxichen.dsh-pet": "342857/1000000",
+            "wxichen.guizang-design": "3801/10000",
+            "wxichen.imbridge": "-75170201/309000000",
+            "wxichen.memory": "-21451393/77250000",
+            "wxichen.perks": "-423529/1000000",
+            "wxichen.yunget": "13152137/25750000",
+            "xixia666.workflow-panel": "3070429/30900000"
+          },
+          "pending": []
+        },
+        "2027-01-02T08:00:00Z": {
+          "debt": {
+            "adcc.mmsp-bridge": "-114584657/309000000",
+            "aiverse.qq-bot": "52735253/154500000",
+            "aiverse.scientific-mode": "1706/15625",
+            "arsnyeon.ds-harness-remote": "370438/4828125",
+            "ds.pojia": "-51301001/309000000",
+            "dsh.purge": "-657143/1000000",
+            "jieapi.backup-helper": "-2425147/6180000",
+            "jieapi.cpa-gateway": "20459873/38625000",
+            "jieapi.desktop-pet": "850923/10300000",
+            "jieapi.github": "-108977677/309000000",
+            "jieapi.kilo-gateway": "503983/12875000",
+            "jieapi.kotlin-kit": "-19108707/103000000",
+            "jieapi.lm-fingerprint": "14987741/77250000",
+            "jieapi.magpie-gateway": "-60150019/309000000",
+            "jieapi.newapi-gateway": "-36513659/154500000",
+            "jieapi.plugin-guide": "165039683/309000000",
+            "jieapi.remote-ports": "-17880497/103000000",
+            "jieapi.vue-language": "429251/19312500",
+            "jinghan.spoof-proxy": "2012917/19312500",
+            "kilon.agent-vscreen": "-20731267/61800000",
+            "larou.toolkit": "11316683/30900000",
+            "lcs.mcp-market": "2454739/51500000",
+            "lcs.skill-market": "37099121/154500000",
+            "lcs.workbuddy": "-8456181/25750000",
+            "lianghuan2191-hub.checkin-gateway": "-42023899/309000000",
+            "lianghuan2191-hub.free-media": "6872189/12875000",
+            "lianghuan2191-hub.novel-workshop": "5218031/51500000",
+            "lianghuan2191-hub.qiguang-ui": "-22765541/154500000",
+            "local.relay-spoof": "-23442731/154500000",
+            "local.session-rollover": "-78011351/309000000",
+            "losting886.music": "17017399/103000000",
+            "losting886.shortflow": "42726311/309000000",
+            "losting886.toybox": "-21234589/61800000",
+            "mi.design-studio": "7597259/15450000",
+            "mi.spoof-proxy": "509279/1000000",
+            "mira-dawn.dsh-purge": "-6075359/25750000",
+            "mo-557.aicode-miyou-pet": "7693757/30900000",
+            "mo-557.container-space-manager": "-81941869/309000000",
+            "plan.planfirst": "24324407/61800000",
+            "qiutian.limit-fallback": "962937/2060000",
+            "qiutian.xingchi-relay": "106107373/309000000",
+            "qwq416.teamwork": "14130767/61800000",
+            "raccoon.gateway": "-2706633/10300000",
+            "sensenova.gateway": "-29126311/77250000",
+            "vanta.gateway": "5719889/20600000",
+            "vanta.niang": "27919981/103000000",
+            "wxichen.artex-ops": "2008617/10300000",
+            "wxichen.dsh-pet": "342857/1000000",
+            "wxichen.guizang-design": "3801/10000",
+            "wxichen.imbridge": "-49795201/309000000",
+            "wxichen.memory": "-15795143/77250000",
+            "wxichen.perks": "-423529/1000000",
+            "wxichen.yunget": "-10191613/25750000",
+            "xixia666.workflow-panel": "5157929/30900000"
+          },
+          "pending": []
+        },
+        "2027-01-02T14:00:00Z": {
+          "debt": {
+            "adcc.mmsp-bridge": "-30153219/103000000",
+            "aiverse.qq-bot": "21474251/51500000",
+            "aiverse.scientific-mode": "1706/15625",
+            "arsnyeon.ds-harness-remote": "1836793/12875000",
+            "ds.pojia": "-8058667/103000000",
+            "dsh.purge": "-657143/1000000",
+            "jieapi.backup-helper": "-667549/2060000",
+            "jieapi.cpa-gateway": "-1207771/3218750",
+            "jieapi.desktop-pet": "1588423/10300000",
+            "jieapi.github": "-25867559/103000000",
+            "jieapi.kilo-gateway": "900429/6437500",
+            "jieapi.kotlin-kit": "-9233707/103000000",
+            "jieapi.lm-fingerprint": "7547997/25750000",
+            "jieapi.magpie-gateway": "-12091673/103000000",
+            "jieapi.newapi-gateway": "-8567053/51500000",
+            "jieapi.plugin-guide": "-40528439/103000000",
+            "jieapi.remote-ports": "-7755497/103000000",
+            "jieapi.vue-language": "1437209/12875000",
+            "jinghan.spoof-proxy": "2503403/12875000",
+            "kilon.agent-vscreen": "-5202089/20600000",
+            "larou.toolkit": "4768061/10300000",
+            "lcs.mcp-market": "7142239/51500000",
+            "lcs.skill-market": "16012207/51500000",
+            "lcs.workbuddy": "-6487431/25750000",
+            "lianghuan2191-hub.checkin-gateway": "-4299633/103000000",
+            "lianghuan2191-hub.free-media": "-2524843/6437500",
+            "lianghuan2191-hub.novel-workshop": "9280531/51500000",
+            "lianghuan2191-hub.qiguang-ui": "-3109347/51500000",
+            "local.relay-spoof": "-3710077/51500000",
+            "local.session-rollover": "-16462117/103000000",
+            "losting886.music": "26142399/103000000",
+            "losting886.shortflow": "22950437/103000000",
+            "losting886.toybox": "-5419863/20600000",
+            "mi.design-studio": "-2177997/5150000",
+            "mi.spoof-proxy": "509279/1000000",
+            "mira-dawn.dsh-purge": "-3919109/25750000",
+            "mo-557.aicode-miyou-pet": "3235419/10300000",
+            "mo-557.container-space-manager": "-17855623/103000000",
+            "plan.planfirst": "10116469/20600000",
+            "qiutian.limit-fallback": "1100437/2060000",
+            "qiutian.xingchi-relay": "45910791/103000000",
+            "qwq416.teamwork": "6768589/20600000",
+            "raccoon.gateway": "-1819133/10300000",
+            "sensenova.gateway": "-7781687/25750000",
+            "vanta.gateway": "7144889/20600000",
+            "vanta.niang": "34544981/103000000",
+            "wxichen.artex-ops": "2846117/10300000",
+            "wxichen.dsh-pet": "342857/1000000",
+            "wxichen.guizang-design": "3801/10000",
+            "wxichen.imbridge": "-8140067/103000000",
+            "wxichen.memory": "-3379631/25750000",
+            "wxichen.perks": "-423529/1000000",
+            "wxichen.yunget": "-7785363/25750000",
+            "xixia666.workflow-panel": "2415143/10300000"
+          },
+          "pending": []
+        },
+        "2027-01-02T20:00:00Z": {
+          "debt": {
+            "adcc.mmsp-bridge": "-8587/40000",
+            "aiverse.qq-bot": "492623/1000000",
+            "aiverse.scientific-mode": "1706/15625",
+            "arsnyeon.ds-harness-remote": "104301/500000",
+            "ds.pojia": "1193/125000",
+            "dsh.purge": "-657143/1000000",
+            "jieapi.backup-helper": "-255687/1000000",
+            "jieapi.cpa-gateway": "-56033/200000",
+            "jieapi.desktop-pet": "112909/500000",
+            "jieapi.github": "-37401/250000",
+            "jieapi.kilo-gateway": "240601/1000000",
+            "jieapi.kotlin-kit": "3113/500000",
+            "jieapi.lm-fingerprint": "98059/250000",
+            "jieapi.magpie-gateway": "-4013/100000",
+            "jieapi.newapi-gateway": "-96367/1000000",
+            "jieapi.plugin-guide": "-321069/1000000",
+            "jieapi.remote-ports": "4601/200000",
+            "jieapi.vue-language": "201029/1000000",
+            "jinghan.spoof-proxy": "284649/1000000",
+            "kilon.agent-vscreen": "-106/625",
+            "larou.toolkit": "-440399/1000000",
+            "lcs.mcp-market": "28713/125000",
+            "lcs.skill-market": "38171/100000",
+            "lcs.workbuddy": "-175483/1000000",
+            "lianghuan2191-hub.checkin-gateway": "1641/31250",
+            "lianghuan2191-hub.free-media": "-318179/1000000",
+            "lianghuan2191-hub.novel-workshop": "16193/62500",
+            "lianghuan2191-hub.qiguang-ui": "13299/500000",
+            "local.relay-spoof": "1913/250000",
+            "local.session-rollover": "-67189/1000000",
+            "losting886.music": "171201/500000",
+            "losting886.shortflow": "307367/1000000",
+            "losting886.toybox": "-182599/1000000",
+            "mi.design-studio": "-84389/250000",
+            "mi.spoof-proxy": "509279/1000000",
+            "mira-dawn.dsh-purge": "-68461/1000000",
+            "mo-557.aicode-miyou-pet": "23703/62500",
+            "mo-557.container-space-manager": "-81527/1000000",
+            "plan.planfirst": "-411417/1000000",
+            "qiutian.limit-fallback": "-19953/50000",
+            "qiutian.xingchi-relay": "-225959/500000",
+            "qwq416.teamwork": "428491/1000000",
+            "raccoon.gateway": "-1809/20000",
+            "sensenova.gateway": "-227363/1000000",
+            "vanta.gateway": "208007/500000",
+            "vanta.niang": "399709/1000000",
+            "wxichen.artex-ops": "357633/1000000",
+            "wxichen.dsh-pet": "342857/1000000",
+            "wxichen.guizang-design": "3801/10000",
+            "wxichen.imbridge": "309/100000",
+            "wxichen.memory": "-14507/250000",
+            "wxichen.perks": "-423529/1000000",
+            "wxichen.yunget": "-104449/500000",
+            "xixia666.workflow-panel": "302037/1000000"
+          },
+          "pending": []
+        }
+      },
+      "seen": {
+        "adcc.mmsp-bridge": "2026-12-13T08:00:00Z",
+        "agnes.free-media": "2026-12-24T20:00:00Z",
+        "aiverse.qq-bot": "2026-12-12T02:00:00Z",
+        "aiverse.scientific-mode": "2026-12-12T02:00:00Z",
+        "arsnyeon.ds-harness-remote": "2026-12-12T02:00:00Z",
+        "ds.pojia": "2026-12-12T02:00:00Z",
+        "dsh.purge": "2026-12-12T02:00:00Z",
+        "jieapi.backup-helper": "2026-12-12T02:00:00Z",
+        "jieapi.cpa-gateway": "2026-12-12T02:00:00Z",
+        "jieapi.desktop-pet": "2026-12-12T02:00:00Z",
+        "jieapi.github": "2026-12-12T02:00:00Z",
+        "jieapi.kilo-gateway": "2026-12-12T02:00:00Z",
+        "jieapi.kotlin-kit": "2026-12-30T20:00:00Z",
+        "jieapi.lm-fingerprint": "2026-12-12T02:00:00Z",
+        "jieapi.magpie-gateway": "2026-12-12T02:00:00Z",
+        "jieapi.newapi-gateway": "2026-12-12T02:00:00Z",
+        "jieapi.plugin-guide": "2026-12-12T02:00:00Z",
+        "jieapi.remote-ports": "2026-12-12T02:00:00Z",
+        "jieapi.vue-language": "2026-12-12T02:00:00Z",
+        "jinghan.spoof-proxy": "2026-12-12T02:00:00Z",
+        "kilon.agent-vscreen": "2026-12-27T20:00:00Z",
+        "larou.toolkit": "2026-12-12T02:00:00Z",
+        "lcs.mcp-market": "2026-12-12T02:00:00Z",
+        "lcs.skill-market": "2026-12-18T20:00:00Z",
+        "lcs.workbuddy": "2026-12-12T02:00:00Z",
+        "lianghuan2191-hub.checkin-gateway": "2026-12-15T14:00:00Z",
+        "lianghuan2191-hub.free-media": "2026-12-24T20:00:00Z",
+        "lianghuan2191-hub.novel-workshop": "2026-12-13T08:00:00Z",
+        "lianghuan2191-hub.qiguang-ui": "2026-12-23T20:00:00Z",
+        "local.relay-spoof": "2026-12-12T02:00:00Z",
+        "local.session-rollover": "2026-12-12T02:00:00Z",
+        "losting886.music": "2026-12-13T08:00:00Z",
+        "losting886.shortflow": "2026-12-14T08:00:00Z",
+        "losting886.toybox": "2026-12-27T20:00:00Z",
+        "mi.design-studio": "2026-12-29T02:00:00Z",
+        "mi.spoof-proxy": "2026-12-12T02:00:00Z",
+        "mira-dawn.dsh-purge": "2026-12-12T02:00:00Z",
+        "mo-557.aicode-miyou-pet": "2026-12-12T02:00:00Z",
+        "mo-557.container-space-manager": "2026-12-27T20:00:00Z",
+        "plan.planfirst": "2026-12-12T02:00:00Z",
+        "qiutian.limit-fallback": "2026-12-12T02:00:00Z",
+        "qiutian.xingchi-relay": "2026-12-12T02:00:00Z",
+        "qwq416.teamwork": "2026-12-23T20:00:00Z",
+        "raccoon.gateway": "2026-12-12T02:00:00Z",
+        "sensenova.gateway": "2026-12-12T02:00:00Z",
+        "vanta.gateway": "2026-12-16T20:00:00Z",
+        "vanta.niang": "2026-12-16T20:00:00Z",
+        "wxichen.artex-ops": "2026-12-22T20:00:00Z",
+        "wxichen.bohrium-gateway": "2026-12-16T08:00:00Z",
+        "wxichen.dsh-pet": "2026-12-12T02:00:00Z",
+        "wxichen.guizang-design": "2026-12-12T02:00:00Z",
+        "wxichen.imbridge": "2026-12-12T02:00:00Z",
+        "wxichen.memory": "2026-12-12T02:00:00Z",
+        "wxichen.perks": "2026-12-20T20:00:00Z",
+        "wxichen.yunget": "2026-12-12T02:00:00Z",
+        "xixia666.workflow-panel": "2026-12-22T20:00:00Z"
+      },
+      "starts_at": "2027-01-01T20:00:00Z"
+    },
+    "samples": {
+      "adcc.mmsp-bridge": {
+        "assets": {
+          "872289160": 10,
+          "872747971": 2,
+          "873124667": 355
+        },
+        "daily_downloads": {
+          "2026-12-14": 26,
+          "2026-12-15": 20,
+          "2026-12-16": 10,
+          "2026-12-19": 15,
+          "2026-12-20": 16,
+          "2026-12-23": 10,
+          "2026-12-24": 20,
+          "2026-12-25": 18,
+          "2026-12-26": 15,
+          "2026-12-30": 34,
+          "2026-12-31": 13,
+          "2027-01-01": 30,
+          "2027-01-02": 17
+        },
+        "repository": "qq1316174657/mmsp-bridge",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "aiverse.qq-bot": {
+        "assets": {
+          "864641954": 106,
+          "870318082": 78,
+          "883492556": 293
+        },
+        "daily_downloads": {
+          "2026-12-13": 86,
+          "2026-12-14": 27,
+          "2026-12-15": 37,
+          "2026-12-16": 11,
+          "2026-12-19": 13,
+          "2026-12-20": 13,
+          "2026-12-23": 8,
+          "2026-12-24": 18,
+          "2026-12-25": 17,
+          "2026-12-26": 13,
+          "2026-12-30": 34,
+          "2026-12-31": 11,
+          "2027-01-01": 29,
+          "2027-01-02": 16
+        },
+        "repository": "yhdmgf/aiverse-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "aiverse.scientific-mode": {
+        "assets": {
+          "864452055": 62,
+          "870156262": 279,
+          "928641436": 276
+        },
+        "daily_downloads": {
+          "2026-12-13": 66,
+          "2026-12-14": 28,
+          "2026-12-15": 40,
+          "2026-12-16": 9,
+          "2026-12-19": 23,
+          "2026-12-20": 19,
+          "2026-12-23": 8,
+          "2026-12-24": 30,
+          "2026-12-25": 33,
+          "2026-12-26": 17,
+          "2026-12-30": 60,
+          "2026-12-31": 22,
+          "2027-01-01": 41,
+          "2027-01-02": 28
+        },
+        "repository": "yhdmgf/aiverse-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "arsnyeon.ds-harness-remote": {
+        "assets": {
+          "825093699": 10,
+          "825627754": 29,
+          "827848569": 8,
+          "828774623": 35,
+          "835695427": 25,
+          "837420089": 8,
+          "839150063": 17,
+          "840987547": 19,
+          "849922848": 37,
+          "858412791": 32,
+          "861310890": 317,
+          "962614505": 42
+        },
+        "daily_downloads": {
+          "2026-12-13": 49,
+          "2026-12-14": 26,
+          "2026-12-15": 16,
+          "2026-12-16": 14,
+          "2026-12-19": 15,
+          "2026-12-20": 15,
+          "2026-12-23": 12,
+          "2026-12-24": 20,
+          "2026-12-25": 9,
+          "2026-12-26": 15,
+          "2026-12-30": 20,
+          "2026-12-31": 8,
+          "2027-01-01": 9,
+          "2027-01-02": 8
+        },
+        "repository": "arsnyeon/ds-harness-remote-aicode",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "ds.pojia": {
+        "assets": {
+          "817850758": 773
+        },
+        "daily_downloads": {
+          "2026-12-13": 47,
+          "2026-12-14": 17,
+          "2026-12-15": 24,
+          "2026-12-16": 8,
+          "2026-12-19": 21,
+          "2026-12-20": 21,
+          "2026-12-23": 14,
+          "2026-12-24": 33,
+          "2026-12-25": 25,
+          "2026-12-26": 18,
+          "2026-12-30": 37,
+          "2026-12-31": 15,
+          "2027-01-01": 31,
+          "2027-01-02": 26
+        },
+        "repository": "1014411313/spoof-proxy",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "dsh.purge": {
+        "assets": {
+          "807037141": 2436
+        },
+        "daily_downloads": {
+          "2026-12-13": 77,
+          "2026-12-14": 63,
+          "2026-12-15": 60,
+          "2026-12-16": 32,
+          "2026-12-19": 71,
+          "2026-12-20": 72,
+          "2026-12-23": 52,
+          "2026-12-24": 71,
+          "2026-12-25": 62,
+          "2026-12-26": 62,
+          "2026-12-30": 75,
+          "2026-12-31": 48,
+          "2027-01-01": 76,
+          "2027-01-02": 67
+        },
+        "repository": "hakusho1dhsj/wuziqi",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "jieapi.backup-helper": {
+        "assets": {
+          "801511272": 668
+        },
+        "daily_downloads": {
+          "2026-12-13": 34,
+          "2026-12-14": 9,
+          "2026-12-15": 14,
+          "2026-12-16": 11,
+          "2026-12-19": 18,
+          "2026-12-20": 16,
+          "2026-12-23": 14,
+          "2026-12-24": 20,
+          "2026-12-25": 11,
+          "2026-12-26": 25,
+          "2026-12-30": 17,
+          "2026-12-31": 11,
+          "2027-01-01": 14,
+          "2027-01-02": 13
+        },
+        "repository": "jieapi/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "jieapi.cpa-gateway": {
+        "assets": {
+          "800818148": 708,
+          "928797289": 242
+        },
+        "daily_downloads": {
+          "2026-12-13": 33,
+          "2026-12-14": 28,
+          "2026-12-15": 31,
+          "2026-12-16": 18,
+          "2026-12-19": 23,
+          "2026-12-20": 19,
+          "2026-12-23": 21,
+          "2026-12-24": 30,
+          "2026-12-25": 27,
+          "2026-12-26": 28,
+          "2026-12-30": 39,
+          "2026-12-31": 24,
+          "2027-01-01": 36,
+          "2027-01-02": 17
+        },
+        "repository": "jieapi/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "jieapi.desktop-pet": {
+        "assets": {
+          "800817950": 801
+        },
+        "daily_downloads": {
+          "2026-12-13": 35,
+          "2026-12-14": 17,
+          "2026-12-15": 13,
+          "2026-12-16": 13,
+          "2026-12-19": 20,
+          "2026-12-20": 17,
+          "2026-12-23": 17,
+          "2026-12-24": 26,
+          "2026-12-25": 13,
+          "2026-12-26": 20,
+          "2026-12-30": 18,
+          "2026-12-31": 16,
+          "2027-01-01": 14,
+          "2027-01-02": 11
+        },
+        "repository": "jieapi/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "jieapi.github": {
+        "assets": {
+          "803903317": 949
+        },
+        "daily_downloads": {
+          "2026-12-13": 49,
+          "2026-12-14": 27,
+          "2026-12-15": 28,
+          "2026-12-16": 15,
+          "2026-12-19": 22,
+          "2026-12-20": 20,
+          "2026-12-23": 14,
+          "2026-12-24": 28,
+          "2026-12-25": 26,
+          "2026-12-26": 22,
+          "2026-12-30": 48,
+          "2026-12-31": 23,
+          "2027-01-01": 40,
+          "2027-01-02": 22
+        },
+        "repository": "jieapi/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "jieapi.kilo-gateway": {
+        "assets": {
+          "822409590": 436,
+          "928792525": 275
+        },
+        "daily_downloads": {
+          "2026-12-13": 30,
+          "2026-12-14": 11,
+          "2026-12-15": 21,
+          "2026-12-16": 15,
+          "2026-12-19": 18,
+          "2026-12-20": 22,
+          "2026-12-23": 12,
+          "2026-12-24": 33,
+          "2026-12-25": 36,
+          "2026-12-26": 26,
+          "2026-12-30": 38,
+          "2026-12-31": 27,
+          "2027-01-01": 44,
+          "2027-01-02": 24
+        },
+        "repository": "jieapi/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "jieapi.kotlin-kit": {
+        "assets": {
+          "969785465": 109
+        },
+        "daily_downloads": {
+          "2027-01-01": 42,
+          "2027-01-02": 27
+        },
+        "repository": "jieapi/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "jieapi.lm-fingerprint": {
+        "assets": {
+          "807609689": 582,
+          "891217307": 431
+        },
+        "daily_downloads": {
+          "2026-12-13": 42,
+          "2026-12-14": 21,
+          "2026-12-15": 26,
+          "2026-12-16": 15,
+          "2026-12-19": 30,
+          "2026-12-20": 24,
+          "2026-12-23": 18,
+          "2026-12-24": 27,
+          "2026-12-25": 25,
+          "2026-12-26": 23,
+          "2026-12-30": 44,
+          "2026-12-31": 20,
+          "2027-01-01": 33,
+          "2027-01-02": 27
+        },
+        "repository": "jieapi/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "jieapi.magpie-gateway": {
+        "assets": {
+          "803084109": 6,
+          "803129163": 690,
+          "928797708": 207
+        },
+        "daily_downloads": {
+          "2026-12-13": 36,
+          "2026-12-14": 27,
+          "2026-12-15": 27,
+          "2026-12-16": 22,
+          "2026-12-19": 19,
+          "2026-12-20": 20,
+          "2026-12-23": 23,
+          "2026-12-24": 32,
+          "2026-12-25": 18,
+          "2026-12-26": 32,
+          "2026-12-30": 27,
+          "2026-12-31": 16,
+          "2027-01-01": 20,
+          "2027-01-02": 18
+        },
+        "repository": "jieapi/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "jieapi.newapi-gateway": {
+        "assets": {
+          "816152202": 917,
+          "928797860": 142
+        },
+        "daily_downloads": {
+          "2026-12-13": 31,
+          "2026-12-14": 13,
+          "2026-12-15": 19,
+          "2026-12-16": 10,
+          "2026-12-19": 17,
+          "2026-12-20": 17,
+          "2026-12-23": 17,
+          "2026-12-24": 21,
+          "2026-12-25": 13,
+          "2026-12-26": 19,
+          "2026-12-30": 20,
+          "2026-12-31": 13,
+          "2027-01-01": 12,
+          "2027-01-02": 13
+        },
+        "repository": "jieapi/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "jieapi.plugin-guide": {
+        "assets": {
+          "801476560": 811
+        },
+        "daily_downloads": {
+          "2026-12-13": 34,
+          "2026-12-14": 17,
+          "2026-12-15": 23,
+          "2026-12-16": 12,
+          "2026-12-19": 21,
+          "2026-12-20": 20,
+          "2026-12-23": 15,
+          "2026-12-24": 28,
+          "2026-12-25": 17,
+          "2026-12-26": 24,
+          "2026-12-30": 21,
+          "2026-12-31": 15,
+          "2027-01-01": 13,
+          "2027-01-02": 15
+        },
+        "repository": "jieapi/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "jieapi.remote-ports": {
+        "assets": {
+          "800818229": 814
+        },
+        "daily_downloads": {
+          "2026-12-13": 32,
+          "2026-12-14": 13,
+          "2026-12-15": 30,
+          "2026-12-16": 12,
+          "2026-12-19": 19,
+          "2026-12-20": 21,
+          "2026-12-23": 15,
+          "2026-12-24": 27,
+          "2026-12-25": 25,
+          "2026-12-26": 21,
+          "2026-12-30": 42,
+          "2026-12-31": 23,
+          "2027-01-01": 36,
+          "2027-01-02": 25
+        },
+        "repository": "jieapi/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "jieapi.vue-language": {
+        "assets": {
+          "822886505": 1035
+        },
+        "daily_downloads": {
+          "2026-12-13": 67,
+          "2026-12-14": 44,
+          "2026-12-15": 27,
+          "2026-12-16": 28,
+          "2026-12-19": 18,
+          "2026-12-20": 21,
+          "2026-12-23": 15,
+          "2026-12-24": 26,
+          "2026-12-25": 22,
+          "2026-12-26": 20,
+          "2026-12-30": 37,
+          "2026-12-31": 16,
+          "2027-01-01": 37,
+          "2027-01-02": 18
+        },
+        "repository": "jieapi/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "jinghan.spoof-proxy": {
+        "assets": {
+          "807037279": 720
+        },
+        "daily_downloads": {
+          "2026-12-13": 33,
+          "2026-12-14": 12,
+          "2026-12-15": 25,
+          "2026-12-16": 15,
+          "2026-12-19": 15,
+          "2026-12-20": 18,
+          "2026-12-23": 10,
+          "2026-12-24": 23,
+          "2026-12-25": 22,
+          "2026-12-26": 15,
+          "2026-12-30": 40,
+          "2026-12-31": 24,
+          "2027-01-01": 34,
+          "2027-01-02": 18
+        },
+        "repository": "hakusho1dhsj/wuziqi",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "kilon.agent-vscreen": {
+        "assets": {
+          "948275144": 154
+        },
+        "daily_downloads": {
+          "2026-12-30": 39,
+          "2026-12-31": 14,
+          "2027-01-01": 35,
+          "2027-01-02": 18
+        },
+        "repository": "wzhen1993/agent-vscreen",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "larou.toolkit": {
+        "assets": {
+          "861026410": 14,
+          "861272348": 7,
+          "861427787": 567
+        },
+        "daily_downloads": {
+          "2026-12-13": 40,
+          "2026-12-14": 19,
+          "2026-12-15": 33,
+          "2026-12-16": 12,
+          "2026-12-19": 25,
+          "2026-12-20": 25,
+          "2026-12-23": 16,
+          "2026-12-24": 28,
+          "2026-12-25": 22,
+          "2026-12-26": 20,
+          "2026-12-30": 41,
+          "2026-12-31": 23,
+          "2027-01-01": 31,
+          "2027-01-02": 23
+        },
+        "repository": "wqchd/toolkit",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "lcs.mcp-market": {
+        "assets": {
+          "801710565": 15,
+          "807037444": 883
+        },
+        "daily_downloads": {
+          "2026-12-13": 49,
+          "2026-12-14": 20,
+          "2026-12-15": 31,
+          "2026-12-16": 15,
+          "2026-12-19": 21,
+          "2026-12-20": 17,
+          "2026-12-23": 13,
+          "2026-12-24": 24,
+          "2026-12-25": 23,
+          "2026-12-26": 19,
+          "2026-12-30": 46,
+          "2026-12-31": 16,
+          "2027-01-01": 37,
+          "2027-01-02": 19
+        },
+        "repository": "hakusho1dhsj/wuziqi",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "lcs.skill-market": {
+        "assets": {
+          "900362540": 25,
+          "902327311": 268
+        },
+        "daily_downloads": {
+          "2026-12-19": 33,
+          "2026-12-20": 25,
+          "2026-12-23": 19,
+          "2026-12-24": 28,
+          "2026-12-25": 17,
+          "2026-12-26": 19,
+          "2026-12-30": 22,
+          "2026-12-31": 12,
+          "2027-01-01": 11,
+          "2027-01-02": 11
+        },
+        "repository": "hakusho1dhsj/wuziqi",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "lcs.workbuddy": {
+        "assets": {
+          "807037576": 791
+        },
+        "daily_downloads": {
+          "2026-12-13": 43,
+          "2026-12-14": 15,
+          "2026-12-15": 18,
+          "2026-12-16": 16,
+          "2026-12-19": 14,
+          "2026-12-20": 23,
+          "2026-12-23": 12,
+          "2026-12-24": 27,
+          "2026-12-25": 21,
+          "2026-12-26": 26,
+          "2026-12-30": 39,
+          "2026-12-31": 19,
+          "2027-01-01": 23,
+          "2027-01-02": 10
+        },
+        "repository": "hakusho1dhsj/wuziqi",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "lianghuan2191-hub.checkin-gateway": {
+        "assets": {
+          "884276817": 27,
+          "886213270": 4,
+          "888895309": 12,
+          "890398684": 25,
+          "891554013": 116,
+          "922733188": 85,
+          "949929942": 69,
+          "966097701": 73,
+          "983171014": 5
+        },
+        "daily_downloads": {
+          "2026-12-16": 26,
+          "2026-12-19": 23,
+          "2026-12-20": 21,
+          "2026-12-23": 16,
+          "2026-12-24": 26,
+          "2026-12-25": 21,
+          "2026-12-26": 15,
+          "2026-12-30": 37,
+          "2026-12-31": 19,
+          "2027-01-01": 38,
+          "2027-01-02": 24
+        },
+        "repository": "lianghuan2191-hub/aicode-qiandaowanguan",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "lianghuan2191-hub.free-media": {
+        "assets": {
+          "935350691": 173
+        },
+        "daily_downloads": {
+          "2026-12-26": 35,
+          "2026-12-30": 16,
+          "2026-12-31": 11,
+          "2027-01-01": 19,
+          "2027-01-02": 22
+        },
+        "repository": "lianghuan2191-hub/aicode-video",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "lianghuan2191-hub.novel-workshop": {
+        "assets": {
+          "871024063": 14,
+          "873058827": 54,
+          "887855045": 55,
+          "899988973": 164,
+          "949991328": 125
+        },
+        "daily_downloads": {
+          "2026-12-14": 21,
+          "2026-12-15": 26,
+          "2026-12-16": 14,
+          "2026-12-19": 21,
+          "2026-12-20": 19,
+          "2026-12-23": 13,
+          "2026-12-24": 21,
+          "2026-12-25": 20,
+          "2026-12-26": 15,
+          "2026-12-30": 35,
+          "2026-12-31": 15,
+          "2027-01-01": 31,
+          "2027-01-02": 17
+        },
+        "repository": "lianghuan2191-hub/aicode-xiaoshuogonfan",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "lianghuan2191-hub.qiguang-ui": {
+        "assets": {
+          "923415629": 224
+        },
+        "daily_downloads": {
+          "2026-12-25": 22,
+          "2026-12-26": 18,
+          "2026-12-30": 38,
+          "2026-12-31": 15,
+          "2027-01-01": 38,
+          "2027-01-02": 20
+        },
+        "repository": "lianghuan2191-hub/aicode-ui",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "local.relay-spoof": {
+        "assets": {
+          "813282195": 460,
+          "813438745": 183
+        },
+        "daily_downloads": {
+          "2026-12-13": 28,
+          "2026-12-14": 11,
+          "2026-12-15": 17,
+          "2026-12-16": 9,
+          "2026-12-19": 19,
+          "2026-12-20": 20,
+          "2026-12-23": 13,
+          "2026-12-24": 23,
+          "2026-12-25": 19,
+          "2026-12-26": 17,
+          "2026-12-30": 38,
+          "2026-12-31": 18,
+          "2027-01-01": 31,
+          "2027-01-02": 16
+        },
+        "repository": "chenjing1855/relay-spoof-plugin",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "local.session-rollover": {
+        "assets": {
+          "807971387": 32,
+          "809919386": 800
+        },
+        "daily_downloads": {
+          "2026-12-13": 30,
+          "2026-12-14": 18,
+          "2026-12-15": 17,
+          "2026-12-16": 9,
+          "2026-12-19": 22,
+          "2026-12-20": 24,
+          "2026-12-23": 16,
+          "2026-12-24": 27,
+          "2026-12-25": 22,
+          "2026-12-26": 24,
+          "2026-12-30": 41,
+          "2026-12-31": 20,
+          "2027-01-01": 33,
+          "2027-01-02": 23
+        },
+        "repository": "chenjing1855/session-rollover-plugin",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "losting886.music": {
+        "assets": {
+          "870108472": 4,
+          "870130792": 9,
+          "870181399": 19,
+          "870256695": 164,
+          "904613148": 2,
+          "905414790": 1,
+          "905492166": 1,
+          "905647485": 2,
+          "905774409": 1,
+          "906116987": 31,
+          "908356318": 264
+        },
+        "daily_downloads": {
+          "2026-12-14": 30,
+          "2026-12-15": 30,
+          "2026-12-16": 10,
+          "2026-12-19": 38,
+          "2026-12-20": 27,
+          "2026-12-23": 10,
+          "2026-12-24": 23,
+          "2026-12-25": 18,
+          "2026-12-26": 17,
+          "2026-12-30": 42,
+          "2026-12-31": 15,
+          "2027-01-01": 32,
+          "2027-01-02": 23
+        },
+        "repository": "losting886/cloud-music",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "losting886.shortflow": {
+        "assets": {
+          "873226192": 126,
+          "900632298": 168,
+          "944717350": 7,
+          "949547573": 137
+        },
+        "daily_downloads": {
+          "2026-12-15": 35,
+          "2026-12-16": 13,
+          "2026-12-19": 31,
+          "2026-12-20": 19,
+          "2026-12-23": 10,
+          "2026-12-24": 22,
+          "2026-12-25": 24,
+          "2026-12-26": 16,
+          "2026-12-30": 40,
+          "2026-12-31": 16,
+          "2027-01-01": 33,
+          "2027-01-02": 18
+        },
+        "repository": "losting886/shortflow",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "losting886.toybox": {
+        "assets": {
+          "949609452": 120
+        },
+        "daily_downloads": {
+          "2026-12-30": 36,
+          "2026-12-31": 16,
+          "2027-01-01": 32,
+          "2027-01-02": 16
+        },
+        "repository": "losting886/toybox",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "mi.design-studio": {
+        "assets": {
+          "957993537": 15,
+          "958264718": 125
+        },
+        "daily_downloads": {
+          "2026-12-30": 50,
+          "2026-12-31": 15,
+          "2027-01-01": 37,
+          "2027-01-02": 15
+        },
+        "repository": "1014411313/spoof-proxy",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "mi.spoof-proxy": {
+        "assets": {
+          "807968841": 11,
+          "812719385": 306,
+          "868388924": 42,
+          "870235787": 17,
+          "870492548": 38,
+          "876870697": 3,
+          "876984434": 461,
+          "974976962": 4,
+          "975004940": 25,
+          "976353744": 46,
+          "983242394": 12
+        },
+        "daily_downloads": {
+          "2026-12-13": 56,
+          "2026-12-14": 66,
+          "2026-12-15": 27,
+          "2026-12-16": 21,
+          "2026-12-19": 26,
+          "2026-12-20": 30,
+          "2026-12-23": 19,
+          "2026-12-24": 27,
+          "2026-12-25": 21,
+          "2026-12-26": 28,
+          "2026-12-30": 45,
+          "2026-12-31": 32,
+          "2027-01-01": 64,
+          "2027-01-02": 35
+        },
+        "repository": "1014411313/spoof-proxy",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "mira-dawn.dsh-purge": {
+        "assets": {
+          "836859496": 669
+        },
+        "daily_downloads": {
+          "2026-12-13": 45,
+          "2026-12-14": 10,
+          "2026-12-15": 24,
+          "2026-12-16": 9,
+          "2026-12-19": 38,
+          "2026-12-20": 15,
+          "2026-12-23": 10,
+          "2026-12-24": 33,
+          "2026-12-25": 31,
+          "2026-12-26": 21,
+          "2026-12-30": 37,
+          "2026-12-31": 18,
+          "2027-01-01": 31,
+          "2027-01-02": 17
+        },
+        "repository": "mira-dawn/dsh-purge",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "mo-557.aicode-miyou-pet": {
+        "assets": {
+          "833175924": 35,
+          "837214933": 29,
+          "846185874": 7,
+          "846668003": 315
+        },
+        "daily_downloads": {
+          "2026-12-13": 27,
+          "2026-12-14": 12,
+          "2026-12-15": 10,
+          "2026-12-16": 8,
+          "2026-12-19": 15,
+          "2026-12-20": 12,
+          "2026-12-23": 10,
+          "2026-12-24": 18,
+          "2026-12-25": 9,
+          "2026-12-26": 21,
+          "2026-12-30": 14,
+          "2026-12-31": 8,
+          "2027-01-01": 8,
+          "2027-01-02": 7
+        },
+        "repository": "mo-557520/aicode-miyou-pet",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "mo-557.container-space-manager": {
+        "assets": {
+          "951338979": 163
+        },
+        "daily_downloads": {
+          "2026-12-30": 42,
+          "2026-12-31": 16,
+          "2027-01-01": 35,
+          "2027-01-02": 24
+        },
+        "repository": "mo-557520/aicode-container-space-manager",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "plan.planfirst": {
+        "assets": {
+          "836550316": 757
+        },
+        "daily_downloads": {
+          "2026-12-13": 38,
+          "2026-12-14": 21,
+          "2026-12-15": 34,
+          "2026-12-16": 15,
+          "2026-12-19": 23,
+          "2026-12-20": 27,
+          "2026-12-23": 13,
+          "2026-12-24": 25,
+          "2026-12-25": 21,
+          "2026-12-26": 22,
+          "2026-12-30": 52,
+          "2026-12-31": 20,
+          "2027-01-01": 35,
+          "2027-01-02": 21
+        },
+        "repository": "mira-dawn/ce",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "qiutian.limit-fallback": {
+        "assets": {
+          "817217073": 513
+        },
+        "daily_downloads": {
+          "2026-12-13": 29,
+          "2026-12-14": 15,
+          "2026-12-15": 14,
+          "2026-12-16": 7,
+          "2026-12-19": 15,
+          "2026-12-20": 22,
+          "2026-12-23": 11,
+          "2026-12-24": 21,
+          "2026-12-25": 10,
+          "2026-12-26": 17,
+          "2026-12-30": 18,
+          "2026-12-31": 10,
+          "2027-01-01": 9,
+          "2027-01-02": 12
+        },
+        "repository": "chenjing1855/session-limit-fallback-plugin",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "qiutian.xingchi-relay": {
+        "assets": {
+          "816142748": 131,
+          "830299533": 488,
+          "957524490": 64,
+          "968539783": 94
+        },
+        "daily_downloads": {
+          "2026-12-13": 34,
+          "2026-12-14": 15,
+          "2026-12-15": 22,
+          "2026-12-16": 13,
+          "2026-12-19": 19,
+          "2026-12-20": 21,
+          "2026-12-23": 19,
+          "2026-12-24": 25,
+          "2026-12-25": 19,
+          "2026-12-26": 18,
+          "2026-12-30": 46,
+          "2026-12-31": 31,
+          "2027-01-01": 49,
+          "2027-01-02": 20
+        },
+        "repository": "chenjing1855/xingchi-relay-plugin",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "qwq416.teamwork": {
+        "assets": {
+          "926279533": 64,
+          "931267131": 77,
+          "953544181": 53,
+          "962815629": 96
+        },
+        "daily_downloads": {
+          "2026-12-25": 25,
+          "2026-12-26": 24,
+          "2026-12-30": 51,
+          "2026-12-31": 20,
+          "2027-01-01": 41,
+          "2027-01-02": 21
+        },
+        "repository": "qwq416/aicode-",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "raccoon.gateway": {
+        "assets": {
+          "801303573": 15,
+          "801395204": 24,
+          "807037737": 767
+        },
+        "daily_downloads": {
+          "2026-12-13": 35,
+          "2026-12-14": 22,
+          "2026-12-15": 41,
+          "2026-12-16": 15,
+          "2026-12-19": 16,
+          "2026-12-20": 15,
+          "2026-12-23": 14,
+          "2026-12-24": 26,
+          "2026-12-25": 18,
+          "2026-12-26": 18,
+          "2026-12-30": 41,
+          "2026-12-31": 18,
+          "2027-01-01": 34,
+          "2027-01-02": 17
+        },
+        "repository": "hakusho1dhsj/wuziqi",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "sensenova.gateway": {
+        "assets": {
+          "807037863": 621
+        },
+        "daily_downloads": {
+          "2026-12-13": 28,
+          "2026-12-14": 11,
+          "2026-12-15": 15,
+          "2026-12-16": 12,
+          "2026-12-19": 13,
+          "2026-12-20": 16,
+          "2026-12-23": 15,
+          "2026-12-24": 22,
+          "2026-12-25": 21,
+          "2026-12-26": 12,
+          "2026-12-30": 34,
+          "2026-12-31": 13,
+          "2027-01-01": 31,
+          "2027-01-02": 15
+        },
+        "repository": "hakusho1dhsj/wuziqi",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "vanta.gateway": {
+        "assets": {
+          "890004617": 22,
+          "893453554": 116,
+          "922106008": 52,
+          "937881382": 25,
+          "943864524": 24,
+          "949730740": 81
+        },
+        "daily_downloads": {
+          "2026-12-19": 21,
+          "2026-12-20": 22,
+          "2026-12-23": 20,
+          "2026-12-24": 24,
+          "2026-12-25": 13,
+          "2026-12-26": 27,
+          "2026-12-30": 15,
+          "2026-12-31": 12,
+          "2027-01-01": 13,
+          "2027-01-02": 12
+        },
+        "repository": "hye-steam/vantacode",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "vanta.niang": {
+        "assets": {
+          "889904955": 144
+        },
+        "daily_downloads": {
+          "2026-12-19": 10,
+          "2026-12-20": 9,
+          "2026-12-23": 7,
+          "2026-12-24": 14,
+          "2026-12-25": 9,
+          "2026-12-26": 10,
+          "2026-12-30": 10,
+          "2026-12-31": 5,
+          "2027-01-01": 4,
+          "2027-01-02": 5
+        },
+        "repository": "hye-steam/vanta-plugins-store",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "wxichen.artex-ops": {
+        "assets": {
+          "922062508": 35,
+          "927492038": 43,
+          "939319071": 156
+        },
+        "daily_downloads": {
+          "2026-12-24": 33,
+          "2026-12-25": 13,
+          "2026-12-26": 22,
+          "2026-12-30": 40,
+          "2026-12-31": 15,
+          "2027-01-01": 27,
+          "2027-01-02": 19
+        },
+        "repository": "wxichen/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "wxichen.dsh-pet": {
+        "assets": {
+          "755373449": 27,
+          "759672229": 6,
+          "759753070": 2,
+          "759784538": 2,
+          "759825852": 4,
+          "759840142": 1,
+          "759861333": 1,
+          "759873837": 11,
+          "762353156": 1,
+          "762391867": 7,
+          "762453111": 1,
+          "762508452": 1,
+          "762534313": 1,
+          "762549371": 1,
+          "762568257": 383,
+          "824716973": 10,
+          "825274850": 46,
+          "829930168": 289,
+          "865146643": 330,
+          "910317290": 68,
+          "927491857": 58,
+          "939320187": 4,
+          "941048484": 27,
+          "943321577": 31,
+          "949216686": 68,
+          "961605954": 17,
+          "963210478": 34,
+          "968075189": 81
+        },
+        "daily_downloads": {
+          "2026-12-13": 79,
+          "2026-12-14": 43,
+          "2026-12-15": 33,
+          "2026-12-16": 29,
+          "2026-12-19": 21,
+          "2026-12-20": 37,
+          "2026-12-23": 19,
+          "2026-12-24": 31,
+          "2026-12-25": 22,
+          "2026-12-26": 41,
+          "2026-12-30": 66,
+          "2026-12-31": 26,
+          "2027-01-01": 36,
+          "2027-01-02": 26
+        },
+        "repository": "wxichen/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "wxichen.guizang-design": {
+        "assets": {
+          "777844769": 578,
+          "825679086": 6,
+          "825898649": 4,
+          "825927117": 463,
+          "830199811": 406,
+          "927493673": 49,
+          "939321858": 101,
+          "961609331": 13,
+          "963244475": 28,
+          "968076506": 72
+        },
+        "daily_downloads": {
+          "2026-12-13": 36,
+          "2026-12-14": 25,
+          "2026-12-15": 31,
+          "2026-12-16": 24,
+          "2026-12-19": 41,
+          "2026-12-20": 48,
+          "2026-12-23": 38,
+          "2026-12-24": 66,
+          "2026-12-25": 41,
+          "2026-12-26": 48,
+          "2026-12-30": 75,
+          "2026-12-31": 48,
+          "2027-01-01": 63,
+          "2027-01-02": 40
+        },
+        "repository": "wxichen/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "wxichen.imbridge": {
+        "assets": {
+          "837124749": 137,
+          "859660772": 3,
+          "860483178": 3,
+          "860527529": 2,
+          "860599038": 237,
+          "927496057": 37,
+          "939324363": 76,
+          "961612249": 10,
+          "963278338": 18,
+          "968080007": 31,
+          "971698885": 33
+        },
+        "daily_downloads": {
+          "2026-12-13": 34,
+          "2026-12-14": 17,
+          "2026-12-15": 23,
+          "2026-12-16": 10,
+          "2026-12-19": 10,
+          "2026-12-20": 11,
+          "2026-12-23": 9,
+          "2026-12-24": 25,
+          "2026-12-25": 17,
+          "2026-12-26": 17,
+          "2026-12-30": 45,
+          "2026-12-31": 20,
+          "2027-01-01": 35,
+          "2027-01-02": 14
+        },
+        "repository": "wxichen/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "wxichen.memory": {
+        "assets": {
+          "835194427": 12,
+          "835380026": 297,
+          "835423142": 2,
+          "835463831": 13,
+          "920827601": 9,
+          "921173986": 27,
+          "927491821": 39,
+          "939318848": 59,
+          "961618203": 20,
+          "963251344": 17,
+          "968086958": 42
+        },
+        "daily_downloads": {
+          "2026-12-13": 32,
+          "2026-12-14": 8,
+          "2026-12-15": 15,
+          "2026-12-16": 12,
+          "2026-12-19": 10,
+          "2026-12-20": 11,
+          "2026-12-23": 29,
+          "2026-12-24": 28,
+          "2026-12-25": 15,
+          "2026-12-26": 20,
+          "2026-12-30": 35,
+          "2026-12-31": 17,
+          "2027-01-01": 16,
+          "2027-01-02": 9
+        },
+        "repository": "wxichen/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "wxichen.perks": {
+        "assets": {
+          "911093958": 3,
+          "911156524": 2,
+          "911200282": 8,
+          "911365432": 4,
+          "911430838": 22,
+          "911496798": 4,
+          "911530674": 2,
+          "911558024": 15,
+          "913852488": 2,
+          "913904061": 3,
+          "914056052": 2,
+          "914154304": 2,
+          "914179287": 2,
+          "914208045": 49,
+          "914467163": 1,
+          "914490698": 1,
+          "914528313": 1,
+          "914546232": 2,
+          "914588178": 1,
+          "914603978": 1,
+          "914634496": 1,
+          "914654044": 2,
+          "914785451": 2,
+          "914919628": 56,
+          "927491819": 106,
+          "932511480": 2,
+          "932593993": 2,
+          "932725708": 4,
+          "939318704": 92,
+          "961618154": 21,
+          "963251390": 25,
+          "968086509": 44,
+          "969813407": 3,
+          "971700687": 23,
+          "976144526": 10,
+          "976482394": 32
+        },
+        "daily_downloads": {
+          "2026-12-23": 46,
+          "2026-12-24": 71,
+          "2026-12-25": 37,
+          "2026-12-26": 39,
+          "2026-12-30": 45,
+          "2026-12-31": 51,
+          "2027-01-01": 44,
+          "2027-01-02": 21
+        },
+        "repository": "wxichen/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "wxichen.yunget": {
+        "assets": {
+          "831566591": 14,
+          "832697506": 82,
+          "846134694": 362,
+          "927496364": 44,
+          "939324154": 84,
+          "961611801": 15,
+          "963277727": 22,
+          "968079366": 69
+        },
+        "daily_downloads": {
+          "2026-12-13": 29,
+          "2026-12-14": 19,
+          "2026-12-15": 28,
+          "2026-12-16": 12,
+          "2026-12-19": 18,
+          "2026-12-20": 20,
+          "2026-12-23": 10,
+          "2026-12-24": 28,
+          "2026-12-25": 23,
+          "2026-12-26": 20,
+          "2026-12-30": 52,
+          "2026-12-31": 18,
+          "2027-01-01": 38,
+          "2027-01-02": 18
+        },
+        "repository": "wxichen/aicode-plugins",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      },
+      "xixia666.workflow-panel": {
+        "assets": {
+          "919876502": 57,
+          "929505130": 134
+        },
+        "daily_downloads": {
+          "2026-12-24": 37,
+          "2026-12-25": 19,
+          "2026-12-26": 17,
+          "2026-12-30": 14,
+          "2026-12-31": 10,
+          "2027-01-01": 10,
+          "2027-01-02": 11
+        },
+        "repository": "xixia666/workflow-panel",
+        "sampled_at": "2027-01-02T01:13:41Z"
+      }
+    }
+  }
+}
