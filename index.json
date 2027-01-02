@@ -1110,6 +1110,18 @@
       ],
       "version": "2.1.8",
       "min_plugin_api_version": "1.0.0"
+    },
+    {
+      "id": "yaoshixiaokou.session-relay",
+      "name": "会话唤起",
+      "description": "顾名思义，让当前会话可以创建并打开新会话，能携带任务摘要继续工作，也可按需查看旧会话记录。",
+      "author": "yaoshixiaokou",
+      "repository": "https://github.com/yaoshixiaokou/session-relay",
+      "homepage": "https://github.com/yaoshixiaokou/session-relay",
+      "license": "MIT",
+      "tags": ["tool", "skill"],
+      "version": "1.0.0",
+      "min_plugin_api_version": "1.0.0"
     }
   ]
 }
